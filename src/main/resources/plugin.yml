@@ -1,0 +1,9 @@
+name: MagmaExp
+version: 1.0
+main: ru.magmaworld.magmaexp.MagmaExp
+api-version: '1.21'
+commands:
+  exp:
+    description: Обмен уровней опыта в склянки
+    usage: /exp <15|30|50|100|auto>
+    
